@@ -35,6 +35,11 @@
 
 ## 5. Hướng dẫn chạy
 
+## Liên kết ứng dụng
+
+- Expo Snack: https://snack.expo.dev/@rahlanthien/th01-notes-rahlanthien
+- GitHub: https://github.com/rahlanthien24-crypto/th01-notes
+
 Cài đặt thư viện:
 
 ```bash
